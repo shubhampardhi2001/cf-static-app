@@ -1,0 +1,6 @@
+applications:
+- name: cf-static-app
+  memory: 64M
+  instances: 1
+  buildpacks:
+    - staticfile_buildpack
